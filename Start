@@ -1,0 +1,131 @@
+export default function HearHerPlayHomepage() {
+  return (
+    <div className="min-h-screen bg-white text-slate-900">
+
+      {/* Top Navigation */}
+      <header className="bg-purple-800 text-yellow-400">
+        <div className="mx-auto max-w-7xl flex items-center justify-between px-6 py-4">
+          <h1 className="text-2xl font-bold tracking-wide">HEAR HER PLAY</h1>
+          <nav className="hidden md:flex gap-6 text-sm font-semibold">
+            <a href="#">Home</a>
+            <a href="#stories">Stories</a>
+            <a href="#sports">Sports</a>
+            <a href="#share">Share Your Voice</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero Section */}
+      <section className="relative bg-purple-900 text-white">
+        <div className="mx-auto max-w-7xl grid lg:grid-cols-2 gap-10 px-6 py-20 items-center">
+          <div>
+            <h2 className="text-5xl font-bold text-yellow-400">HEAR HER PLAY</h2>
+            <p className="mt-6 text-xl">
+              Amplifying the voices of women athletes everywhere.
+            </p>
+            <p className="mt-4 text-lg text-purple-200">
+              Women’s sports are growing — but the voices of women athletes
+              still fight to be heard.
+            </p>
+
+            <div className="mt-8 flex gap-4">
+              <button className="bg-yellow-400 text-purple-900 px-6 py-3 rounded-xl font-semibold">
+                Share Your Story
+              </button>
+              <button className="border border-yellow-400 px-6 py-3 rounded-xl font-semibold">
+                Join the Movement
+              </button>
+            </div>
+          </div>
+
+          <div className="rounded-3xl overflow-hidden shadow-xl">
+            <img src="/hero.jpg" alt="Women in sports" />
+          </div>
+        </div>
+      </section>
+
+      {/* Featured Story */}
+      <section className="mx-auto max-w-6xl px-6 py-20">
+        <h3 className="text-3xl font-bold mb-6">Women Athletes Deserve to Be Heard</h3>
+        <p className="text-lg text-slate-600 leading-relaxed">
+          Hear Her Play exists to amplify the voices of women athletes everywhere. From basketball
+          courts to soccer fields, from golf courses to hockey rinks, women athletes continue to
+          push for visibility, opportunity, and respect.
+        </p>
+      </section>
+
+      {/* Sports Section */}
+      <section id="sports" className="bg-slate-100 py-20">
+        <div className="mx-auto max-w-6xl px-6">
+          <h3 className="text-3xl font-bold mb-10">Sports</h3>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center font-semibold">
+            <div>🏀 Basketball</div>
+            <div>⚽ Soccer</div>
+            <div>🏒 Ice Hockey</div>
+            <div>🏑 Field Hockey</div>
+            <div>🏐 Volleyball</div>
+            <div>⛳ Golf</div>
+            <div>🏃‍♀️ Track</div>
+          </div>
+        </div>
+      </section>
+
+      {/* Stories Grid */}
+      <section id="stories" className="mx-auto max-w-6xl px-6 py-20">
+        <h3 className="text-3xl font-bold mb-10">Athlete Stories</h3>
+
+        <div className="grid md:grid-cols-3 gap-8">
+
+          <div className="bg-white shadow rounded-2xl p-6">
+            <h4 className="font-bold">Soccer – Texas</h4>
+            <p className="text-slate-600 mt-2">"Our girls team practiced on a field with no lights while the boys had a stadium."</p>
+          </div>
+
+          <div className="bg-white shadow rounded-2xl p-6">
+            <h4 className="font-bold">Basketball – Philadelphia</h4>
+            <p className="text-slate-600 mt-2">"We fought for equal gym time."</p>
+          </div>
+
+          <div className="bg-white shadow rounded-2xl p-6">
+            <h4 className="font-bold">Ice Hockey – Minnesota</h4>
+            <p className="text-slate-600 mt-2">"Girls hockey is growing, but funding still lags."</p>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Share Story Section */}
+      <section id="share" className="bg-purple-800 text-white py-20">
+        <div className="mx-auto max-w-4xl text-center px-6">
+          <h3 className="text-3xl font-bold text-yellow-400">Share Your Voice</h3>
+          <p className="mt-4 text-lg">
+            Are you a woman athlete with a story to tell? Help amplify the movement.
+          </p>
+
+          <div className="mt-8 grid gap-4">
+            <input className="p-3 rounded text-black" placeholder="Name" />
+            <input className="p-3 rounded text-black" placeholder="City" />
+            <input className="p-3 rounded text-black" placeholder="Sport" />
+            <textarea className="p-3 rounded text-black" placeholder="Your story"></textarea>
+
+            <button className="bg-yellow-400 text-purple-900 font-semibold py-3 rounded">
+              Submit Your Story
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer id="contact" className="bg-purple-900 text-purple-200 py-10">
+        <div className="mx-auto max-w-6xl px-6 text-center">
+          <h4 className="text-xl font-bold text-yellow-400">HEAR HER PLAY</h4>
+          <p className="mt-2">Amplifying the voices of women athletes everywhere.</p>
+          <p className="mt-4">hello@hearherplay.org</p>
+        </div>
+      </footer>
+
+    </div>
+  );
+}
